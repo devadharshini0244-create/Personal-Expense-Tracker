@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <div>
+                <p class="tagline">PERSONAL FINANCE MANAGER</p>
+                <h1>Expense Tracker</h1>
+                <p class="subtitle">Track your money. Manage your future.</p>
+            </div>
+            <div class="header-icon">₹</div>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="dashboard">
+
+            <div class="card balance-card">
+                <div class="card-top">
+                    <span>Total Balance</span>
+                    <span class="card-icon">💰</span>
+                </div>
+                <h2 id="balance">₹0.00</h2>
+                <p>Your available balance</p>
+            </div>
+
+            <div class="card income-card">
+                <div class="card-top">
+                    <span>Total Income</span>
+                    <span class="card-icon">📈</span>
+                </div>
+                <h2 id="totalIncome">₹0.00</h2>
+                <p>Money received</p>
+            </div>
+
+            <div class="card expense-card">
+                <div class="card-top">
+                    <span>Total Expenses</span>
+                    <span class="card-icon">📉</span>
+                </div>
+                <h2 id="totalExpenses">₹0.00</h2>
+                <p>Money spent</p>
+            </div>
+
+        </section>
+
+        <section class="transaction-section">
+
+            <div class="section-heading">
+                <h2>Add a Transaction</h2>
+                <p>Enter your income and expenses below.</p>
+            </div>
+
+            <div class="form-grid">
+
+                <form id="incomeForm" class="form-card">
+
+                    <h3>➕ Add Income</h3>
+
+                    <label for="incomeDescription">
+                        Description
+                    </label>
+
+                    <input
+                        type="text"
+                        id="incomeDescription"
+                        placeholder="e.g. Salary"
+                        required
+                    >
+
+                    <label for="incomeAmount">
+                        Amount (₹)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="incomeAmount"
+                        placeholder="Enter amount"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+
+                    <button type="submit" class="income-button">
+                        Add Income
+                    </button>
+
+                </form>
+
+                <form id="expenseForm" class="form-card">
+
+                    <h3>➖ Add Expense</h3>
+
+                    <label for="expenseDescription">
+                        Description
+                    </label>
+
+                    <input
+                        type="text"
+                        id="expenseDescription"
+                        placeholder="e.g. Food"
+                        required
+                    >
+
+                    <label for="expenseAmount">
+                        Amount (₹)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="expenseAmount"
+                        placeholder="Enter amount"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+
+                    <button type="submit" class="expense-button">
+                        Add Expense
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="history-section">
+
+            <div class="section-heading">
+                <h2>Transaction History</h2>
+                <p>All your income and expenses in one place.</p>
+            </div>
+
+            <div class="history-card">
+
+                <ul id="transactionList">
+                </ul>
+
+                <p id="emptyMessage" class="empty-message">
+                    No transactions yet. Add your first transaction!
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Personal Expense Tracker | Manage your money wisely.</p>
+    </footer>
+
+    <!-- Connect JavaScript only once -->
+    <script src="script.js"></script>
+
+</body>
+</html>
