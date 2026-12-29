@@ -6,6 +6,9 @@ A simple and responsive Personal Expense Tracker built using HTML, CSS, and Java
 ## 📌 About the Project
 
 Personal Expense Tracker helps users manage their daily income and expenses. It automatically calculates the total balance, income, and expenses.
+## 📸 Project Screenshot
+
+![Personal Expense Tracker](expense-tracker.png)
 
 ## ✨ Features
 
